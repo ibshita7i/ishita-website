@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Ishita | Personal Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Ishita</h1>
+    <p>First-Year B.Com (Hons) Student | Learning Web Development</p>
+    <button onclick="goContact()">Contact Me</button>
+</header>
+
+<section>
+    <h2>About Me</h2>
+    <p>
+        Hello! My name is Ishita. I am a first-year B.Com (Hons) student.
+        I am learning web development and building beginner projects.
+    </p>
+</section>
+
+<section>
+    <h2>Skills</h2>
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript (Beginner)</li>
+        <li>GitHub</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Project</h2>
+    <p>Personal website built using HTML, CSS, and JavaScript.</p>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <p>Email: ishita12commerce@gmail.com</p>
+</section>
+
+<footer>
+    <p>© 2026 Ishita</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
